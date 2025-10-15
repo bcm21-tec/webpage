@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto';
+}
+
+body {
+  background: linear-gradient(rgba(134, 131, 131, 0),rgba(0,0,0,5)),url('sky44.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+
+.first-ul-element {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  margin-right: 80px;
+  padding-top: 40px;
+  gap: 23px;
+}
+
+  ul li {
+    list-style-type: none;
+  }
+
+  ul li a {
+    text-decoration: none;
+    color: #fff;
+    transition: 0.25s ease-in-out;
+  }
+
+  ul li a:hover {
+    color: #000;
+  }
+
+  .for-all-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     margin-top: 70px;
+  }
+
+  .all-svg-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 170px;
+    margin-top: 50px;
+   
+  }
+
+  .first-h2-element {
+    font-size: 80px;
+    color: #fff;
+  }
+
+  .svg {
+    width: 50px;
+    fill: #fff;
+  }
+
+  .nested-h4-element {
+    color: #fff;
+    font-weight: 500;
+    padding-top: 6px;
+  }
+
+
+  .nested-p-element {
+    color: #dad8d8;
+    margin-left: -40px;
+    padding-top: 10px;
+    font-size: 13px;
+    font-weight: lighter;
+  }
+
+    .div-element {
+      padding-left: 40px;
+      background-color: #fff;
+      margin-top: 60px;
+      padding-bottom: 20px;
+      border: 0;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 360px;
+      padding-right: 25px;
+
+  }
+
+.first-h3-element {
+  padding: 20px 80px;
+  text-align: center;
+}
+
+.name {
+  width: 340px;
+  height: 38px;
+  border-radius: 6px;
+  border: #837e7e 1px solid;
+  margin-right: 40px;
+  padding-left: 10px;
+  
+  
+}
+
+.first-p-element {
+  font-size: 13px;
+  color: #444444;
+  font-weight: bold;
+  padding-bottom: 12px;
+  padding-top: 12px;
+}
+
+.first-p-element span {
+  font-weight: lighter;
+}
+
+.textarea {
+  width: 340px;
+  height: 90px;
+  display: block;
+  border-radius: 6px;
+  border: #837e7e 1px solid;
+
+}
+
+.first-button {
+  width: 100%;
+  max-width: 340px;
+  margin-top: 10px;
+  background: #15007b;
+  color: #fff;
+  height: 40px;
+  border: 0;
+  border-radius: 6px;
+}
+
+
+
+
+
+
+
+

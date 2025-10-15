@@ -1,0 +1,281 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto';
+}
+
+.navigation-bar {
+  display: flex;
+  margin-left: 40px;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  
+}
+
+.first-h3-element {
+  font-size: 28px;
+  font-weight: bold;
+  padding-left: 180px;
+  /* font-family: 'Oswald'; */
+  
+}
+
+.first-ul-element {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  margin-right: 80px;
+  list-style: none;
+
+}
+
+.first-li-element a {
+  text-decoration: none;
+  color: #000;
+  font-size: 20px;
+  font-weight: bold;
+  /* font-family: 'Oswald'; */
+  
+}
+
+.first-li-element a:hover {
+  color: #0000ff;
+  transition: 0.15s ease-in-out;
+}
+
+.first-image {
+  background: linear-gradient(rgba(50, 50, 50, 0.51),rgba(0,0,0,5)),url('background-22.jpg');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-width: 100vw;
+  width: 100%;
+  height: 600px;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  /* padding-left: 100px; */
+
+}
+.nested-div-1 {
+  backdrop-filter: blur(2px); 
+ 
+}
+
+.first-h2-heading {
+   padding: 30px ;
+   padding-bottom: 0;
+}
+
+.first-p-element {
+  font-size: 20px;
+  padding-top: 5px;
+  
+}
+
+.first-button {
+  margin-bottom: 80px;
+  width: 140px;
+  height: 44px;
+  background: #3d3dee;
+  border: 0;
+  border-radius: 2px;
+  transition: 0.25.s ease-in;
+}
+
+.first-button:hover {
+  box-shadow: #3d3dee 1px 2px 2px;
+}
+
+.first-button a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+.first-div-element {
+  display: flex;
+  gap: 100px;
+  margin-left: 120px;
+  margin-top: 60px;
+  margin-right: 120px;
+
+}
+
+.nested-first-div-element {
+  display: flex;
+  flex-direction: column;
+  width: 800px;
+  
+}
+
+.second-h2-element {
+  font-size: 35px;
+}
+
+.second-li-element {
+  font-size: 15px;
+  padding-top: 12px;
+  line-height: 22px;
+}
+
+.h2-p-paragraph {
+  font-size: 15px;
+  padding-top: 12px;
+  line-height: 20px;
+}
+
+.second-img-div {
+  background: linear-gradient(rgba(246, 238, 238, 0.2),rgba(1, 1, 1, 0.611)),url('protfolio.jpg');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 310px;
+  margin-bottom: 30px;
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  /* padding-left: 100px; */
+}
+
+.second-h3-element {
+  margin-top: 80px;
+  margin-left: 80px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  position: relative;
+  padding-bottom: 12px;
+  /* text-decoration: underline;
+  text-underline-offset: 12px;
+  text-decoration-color: #2ab1e1; */
+ 
+}
+
+.second-h3-element::after {
+  position: absolute;
+  content: '';
+  height: 4px;
+  width: 10%;
+  background: #2ab1e1;
+  left: 0;
+  bottom: 0;
+  border-radius: 2px;
+  
+  
+ 
+}
+
+.third-ul-element {
+  margin-top: 22px;
+  margin-left: 88px;
+}
+
+.third-li-element {
+  width: 1100px;
+  padding-top: 18px;
+  font-size: 15px;
+  color: #fff;
+}
+
+.second-div-element {
+  display: flex;
+  margin: 34px 180px;
+  gap: 80px;
+}
+
+.testimonials {
+ margin-bottom: 20px;
+ font-size: 32px;
+ 
+}
+
+.Blog {
+ margin-bottom: 20px;
+ font-size: 32px;
+
+}
+
+.second-first-nested-div-element {
+  width: 500px;
+  box-shadow: 0 0 10px 5px rgba(176, 172, 172, 0.374);
+  font-size: 15px;
+  /* display: flex; */
+  
+}
+
+.second-first-nested-div-element-2 {
+  width: 500px;
+  font-size: 15px;
+  box-shadow: 0 0 10px 5px rgba(176, 172, 172, 0.374);
+  padding-top: 20px;
+  border-radius: 18px;
+
+}
+
+.symbol-1 {
+  width: 45px;
+  fill: #0000ffdb;
+  
+}
+
+.symbol-2 {
+  width: 22px;
+  fill: #0000ffdb;
+  padding-left: 420px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.div-p-paragraph {
+  padding-left: 12px;
+  padding-right: 12px;
+  line-height: 18px;
+  color: #201f1f;
+}
+
+.second-button {
+  margin: 20px 18px;
+  width: 160px;
+  height: 50px;
+  color: #fff;
+  background-color: #756e6e;
+  font-size: 15px;
+  border: 0;
+  border-radius: 8px;
+  transition: 0.15s ease-in-out;
+  font-weight: 700;
+ 
+}
+
+.second-button:hover {
+  background-color: #fff;
+  color: #756e6e;
+  box-shadow: 0 0 8px 3px rgba(88, 85, 85, 0.499);
+  /* font-weight: 700; */
+}
+
+.first-footer {
+  width: 100%;
+  height: 60px;
+  background-color: #201f1f;
+}
+
+.last-paragraph {
+  padding-left: 80px;
+  padding-top: 20px;
+  font-size: 18px;
+  color: #fff;
+}
+
+
+
